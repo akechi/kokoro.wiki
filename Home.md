@@ -4,6 +4,9 @@ Server list
 * [raatoo](http://github.com/akechi/raatoo) (vm on kokoro)
     * Gentoo Linux
     * public
-* ksmz (vm on kokoro for supermomonga)
+* game (vm on kokoro)
+    * OS
+    * public
+* ksmz (vm on kokoro)
     * Debian GNU/Linux (stable)
     * private
