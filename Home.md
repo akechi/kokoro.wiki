@@ -3,15 +3,15 @@ Server list
 * kokoro (host)
     * Gentoo Linux + systemd
     * nginx 80
-* [raatoo](http://github.com/akechi/raatoo) (vm on kokoro)
+* [kokoro/raatoo](http://github.com/akechi/raatoo) (vm on kokoro)
     * Gentoo Linux + systemd
     * public ssh 9222
     * http 9280 -> 80
-* game (vm on kokoro)
+* kokoro/game (vm on kokoro)
     * Funtoo Linux + openrc
     * protected ssh 9422
     * minecraft 25565
     * openclonk (?)
-* ksmz (vm on kokoro)
+* kokoro/ksmz (vm on kokoro)
     * Debian GNU/Linux (stable) + openrc
     * private ssh 9322 (only for supermomonga)
