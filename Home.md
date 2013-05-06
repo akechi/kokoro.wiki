@@ -10,7 +10,7 @@ Server list
 * kokoro/game (vm on kokoro)
     * Funtoo Linux + openrc
     * protected ssh 9422
-    * minecraft 25565
+    * minecraft 25565, 8123, 8126
     * openclonk (?)
 * kokoro/ksmz (vm on kokoro)
     * Debian GNU/Linux (stable) + openrc
