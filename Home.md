@@ -7,6 +7,7 @@ Server list
     * Gentoo Linux + systemd
     * public ssh 9222
     * http 9280 -> 80
+    * UDP 60000,60001 for mosh
 * kokoro/game (vm on kokoro)
     * Funtoo Linux + openrc
     * protected ssh 9422
@@ -16,3 +17,4 @@ Server list
     * Debian GNU/Linux (stable) + openrc
     * private ssh 9322 (only for supermomonga)
     * http 80 -> ksmz, 9381 -> jenkins subdomain
+    * UDP 60100,60101 for mosh
