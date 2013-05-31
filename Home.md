@@ -16,6 +16,8 @@ Server list
     * openclonk 9411,9412 (?)
 * kokoro/ksmz (vm on kokoro)
     * Debian GNU/Linux (stable) + openrc
-    * private ssh 9322 (only for supermomonga)
-    * http 80 -> ksmz, 9381 -> jenkins subdomain
-    * UDP 60100,60101 for mosh
+    * Ports
+        * private ssh 9322 (only for supermomonga)
+        * http 80 -> ksmz, 9381 -> jenkins subdomain
+        * UDP 60100,60101 for mosh
+        * 6668 for lingr-irc gateway
