@@ -9,11 +9,6 @@ Server list
     * public ssh 9222
     * http 9280 -> 80
     * UDP 60000,60001 for mosh
-* kokoro/game (vm on kokoro)
-    * Funtoo Linux + openrc
-    * protected ssh 9422
-    * minecraft 25565, 8123, 8126
-    * openclonk 9411,9412 (?)
 * kokoro/ksmz (vm on kokoro)
     * Debian GNU/Linux (stable) + openrc
     * Ports
@@ -21,3 +16,11 @@ Server list
         * http 80 -> ksmz, 9381 -> jenkins subdomain
         * UDP 60100,60101 for mosh
         * 6668 for lingr-irc gateway
+* kokoro/game (vm on kokoro)
+    * Funtoo Linux + openrc
+    * protected ssh 9422
+    * minecraft 25565, 25566, 8123, 8126
+    * openclonk 9411,9412 (?)
+* kokoro/dmp (debian temporary server; vm on kokoro)
+    * Debian GNU/Linux (sid) + openrc
+    * private ssh 9522
