@@ -24,3 +24,4 @@ Server list
 * kokoro/gemp (gentoo temporary server; vm on kokoro)
     * copied from raatoo on Jun 8, 2013
     * private ssh 9522
+    * unused http 9580
