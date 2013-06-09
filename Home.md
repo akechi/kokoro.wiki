@@ -21,6 +21,6 @@ Server list
     * protected ssh 9422
     * minecraft 25565, 25566, 8123, 8126
     * openclonk 9411,9412 (?)
-* kokoro/dmp (debian temporary server; vm on kokoro)
-    * Debian GNU/Linux (sid) + openrc
+* kokoro/gemp (gentoo temporary server; vm on kokoro)
+    * copied from raatoo on Jun 8, 2013
     * private ssh 9522
