@@ -9,6 +9,7 @@ Server list
     * public ssh 9222
     * http 9280 -> 80
     * UDP 60000,60001 for mosh
+    * TCP,UDP 24241
 * kokoro/ksmz (vm on kokoro)
     * Debian GNU/Linux (stable) + openrc
     * Ports
