@@ -21,6 +21,7 @@ Server list
     * Funtoo Linux + openrc
     * protected ssh 9422
     * minecraft 25565, 25566, 8123, 8126
+    * nrepl 7888
     * openclonk 9411,9412 (?)
 * kokoro/gemp (gentoo temporary server; vm on kokoro)
     * copied from raatoo on Jun 8, 2013
