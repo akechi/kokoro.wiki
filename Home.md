@@ -17,6 +17,7 @@ Server list
         * http 80 -> ksmz, 9381 -> jenkins subdomain
         * UDP 60100,60101 for mosh
         * 6668 for lingr-irc gateway
+        * TCP and UDP / 20 and 21 for FTP
 * kokoro/game (vm on kokoro)
     * Funtoo Linux + openrc
     * protected ssh 9422
