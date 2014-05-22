@@ -4,6 +4,7 @@ Server list
     * Gentoo Linux + systemd
     * nginx 80
     * openvpn server?
+    * 25567, 25568 (probably for crafuccino)
 * [kokoro/raatoo](http://github.com/akechi/raatoo) (vm on kokoro)
     * Gentoo Linux + systemd
     * public ssh 9222
