@@ -34,11 +34,13 @@
 
 newegg.caで 04/25/2013 に購入した
 
-11-119-261	CASE CM | RC-120A-KKN1 RT	
-$49.99
+* Case
+    * Motherboard 11-119-261	CASE CM | RC-120A-KKN1 RT	
+    * $49.99
 
-13-128-526	MB GIGABYTE|GA-H61N-USB3 H61 1155 R	
-$79.99
+* Motherboard http://www.newegg.ca/Product/Product.aspx?Item=N82E16813128526&nm_mc=TEMC-RMA-Approvel&cm_mmc=TEMC-RMA-Approvel-_-Content-_-text-_-
+    * 13-128-526	MB GIGABYTE|GA-H61N-USB3 H61 1155 R	
+    * $79.99
 
 17-139-026	PSU CORSAIR|430W CX430 R	
 $44.99
