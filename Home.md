@@ -15,6 +15,7 @@
     * Ports
         * private ssh 9322 (only for supermomonga)
         * http 80 -> ksmz 9380, 9381 -> jenkins subdomain
+        * 9382 for alternative web server
         * UDP 60100,60101 for mosh
         * 6668 for lingr-irc gateway
         * TCP and UDP / 20 and 21 for FTP
