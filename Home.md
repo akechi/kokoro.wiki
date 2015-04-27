@@ -11,7 +11,8 @@
     * UDP 60000,60001 for mosh
     * TCP,UDP 24241
 * kokoro/ksmz (kvm on kokoro)
-    * Debian GNU/Linux (stable) + openrc
+    * ~~Debian GNU/Linux (stable) + openrc~~
+    * Ubuntu server 14.04 LTS
     * Ports
         * private ssh 9322 (only for supermomonga)
         * http 80 -> ksmz 9380, 9381 -> jenkins subdomain
@@ -30,6 +31,9 @@
     * ssh 2222 (user: core)
 * kokoro/kokore/akechi.rukkit (docker)
     * no ssh
+* kokoro/ubmono
+    * Ubuntu server 14.04 (LTS)
+    * ssh 9522 -> 22
 
 ## Server physical info
 
