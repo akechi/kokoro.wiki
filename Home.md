@@ -21,7 +21,7 @@
         * 6668 for lingr-irc gateway
         * TCP and UDP / 20 and 21 for FTP
         * 25567, 25568 (probably for crafuccino)
-        * VNC: 25901 -> 5091
+        * VNC: 5901 -> 5091
 * kokoro/game (kvm on kokoro)
     * GOING TO BE REMOVED
     * Funtoo Linux + openrc
