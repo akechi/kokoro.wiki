@@ -22,6 +22,7 @@
         * TCP and UDP / 20 and 21 for FTP
         * 25567, 25568 (probably for crafuccino)
         * VNC: 5901 -> 5091
+        * tutum: 6783/tcp, 6783/udp, 2375/tcp
 * kokoro/game (kvm on kokoro)
     * GOING TO BE REMOVED
     * Funtoo Linux + openrc
