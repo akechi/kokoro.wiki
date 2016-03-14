@@ -33,6 +33,10 @@
     * ssh 2222 (user: core)
 * kokoro/kokore/akechi.rukkit (docker)
     * no ssh
+* kokoro/ubmono2
+    * Ubuntu desktop 15.10
+    * ssh 9522 -> 22
+    * x11vnc 5900 -> 5900
 * kokoro/ubmono
     * Ubuntu server 14.04 (LTS)
     * ssh 9522 -> 22
